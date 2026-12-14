@@ -43,3 +43,7 @@ app-example
 /android
 
 .env
+# Environment
+.env
+.env.local
+.env.*.local
